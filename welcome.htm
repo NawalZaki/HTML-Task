@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Welcome page of my personal website">
+<!-- Redirect to Home page after 5 seconds -->
+<meta http-equiv="refresh" content="5; url=Home.html">
+<title>Welcome</title>
+<link rel="icon" href="resources/images/favicon.svg" type="image/svg+xml">
+<style>
+html,body{height:100%;margin:0}
+body{background-color:#1e3c72;               /* page background colour */
+     background-image:url("resources/images/welcome-bg.svg"); /* bonus: full-page background image */
+     background-size:cover;background-position:center;background-repeat:no-repeat;
+     font-family:Georgia,"Times New Roman",serif;color:#fff;text-align:center;
+     display:flex;flex-direction:column;justify-content:center;align-items:center}
+.statement{font-size:2.6rem;font-style:italic;color:#ffd166;text-shadow:2px 2px 6px rgba(0,0,0,.4);margin:0}
+.name{font-size:1.8rem;margin:.4em 0 1em}
+.skip{position:fixed;bottom:20px;left:0;right:0;text-align:center}
+.skip a{color:#fff;font-size:1.1rem;background:rgba(0,0,0,.35);padding:8px 20px;border-radius:20px;text-decoration:none}
+</style>
+</head>
+<body>
+<h1 class="statement">Welcome to my personal website</h1>
+<p class="name">Ahmed Mohamed</p>
+<img src="resources/images/welcome.svg" alt="Welcome image" width="320" height="220">
+<!-- Bonus: background sound. Autoplay is blocked by most browsers, so the user starts it. -->
+<audio controls loop autoplay style="margin-top:20px">
+  <source src="resources/media/background.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+<div class="skip"><a href="Home.html" target="_self">Skip Intro</a></div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact form without tables - fieldset, label, tabindex, accesskey">
+<title>Contact me (no table)</title>
+<link rel="icon" href="resources/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="resources/css/style.css">
+</head>
+<body>
+<div class="wrap">
+<h1 class="center">Contact me</h1>
+<form action="Thankyou.htm" method="get">
+<fieldset>
+  <legend>Personal data</legend>
+  <div class="row"><label for="name">Your <u>N</u>ame:</label>
+    <input type="text" id="name" name="name" tabindex="1" accesskey="n"></div>
+  <fieldset>
+    <legend>Gender</legend>
+    <div><input type="radio" id="male" name="gender" value="male" tabindex="2" accesskey="m"><label for="male"> <u>M</u>ale</label></div>
+    <div><input type="radio" id="female" name="gender" value="female" tabindex="3" accesskey="f"><label for="female"> <u>F</u>emale</label></div>
+  </fieldset>
+  <div class="row"><label for="marital">Marital status:</label>
+    <select id="marital" name="marital" tabindex="4" accesskey="s">
+      <option value="single">single</option>
+      <option value="married">married</option>
+      <option value="other" selected>other</option>
+    </select></div>
+</fieldset>
+
+<fieldset>
+  <legend>About the website</legend>
+  <fieldset>
+    <legend>Your opinion on the website</legend>
+    <div><input type="radio" id="vg" name="opinion" value="very-good" tabindex="5"><label for="vg"> Very good</label></div>
+    <div><input type="radio" id="gd" name="opinion" value="good" tabindex="6"><label for="gd"> Good</label></div>
+    <div><input type="radio" id="fr" name="opinion" value="fair" tabindex="7"><label for="fr"> Fair</label></div>
+  </fieldset>
+  <div class="row"><label for="source">You know about my website from:</label>
+    <select id="source" name="source" multiple size="4" tabindex="8">
+      <option value="internet">internet</option>
+      <option value="friend">friend</option>
+      <option value="search-engine">search engine</option>
+      <option value="other">other</option>
+    </select></div>
+</fieldset>
+
+<fieldset>
+  <legend>Your message</legend>
+  <div class="row"><label for="mail"><u>E</u>mail:</label>
+    <input type="email" id="mail" name="mail" tabindex="9" accesskey="e"></div>
+  <div class="row"><label for="subject">Subject:</label>
+    <input type="text" id="subject" name="subject" tabindex="10" accesskey="j"></div>
+  <div class="row"><label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" cols="30" tabindex="11" accesskey="g"></textarea></div>
+</fieldset>
+<p class="center"><input type="submit" value="Submit" tabindex="12" accesskey="u"> <input type="reset" value="Reset" tabindex="13" accesskey="r"></p>
+</form>
+<p class="center"><small>Access keys: Alt+N name, Alt+M male, Alt+F female, Alt+S status, Alt+E email, Alt+J subject, Alt+G message, Alt+U submit, Alt+R reset (Alt+Shift+key in Firefox)</small></p>
+<p class="center"><a href="Contact.htm">Table version</a> | <a href="Home.html">Home</a></p>
+</div>
+</body>
+</html>

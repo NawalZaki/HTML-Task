@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact form (table version, GET method)">
+<title>Contact me</title>
+<link rel="icon" href="resources/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="resources/css/style.css">
+</head>
+<body>
+<div class="wrap">
+<form action="Thankyou.htm" method="get">
+<table class="form">
+  <caption>Contact me</caption>
+  <tr><td>Your Name:</td><td><input type="text" name="name"></td></tr>
+  <tr><td>Your opinion on the website:</td><td>
+    <input type="radio" name="opinion" value="very-good" id="o1"><label for="o1"> Very good</label><br>
+    <input type="radio" name="opinion" value="good" id="o2"><label for="o2"> Good</label><br>
+    <input type="radio" name="opinion" value="fair" id="o3"><label for="o3"> Fair</label>
+  </td></tr>
+  <tr><td>Gender:</td><td>
+    <input type="radio" name="gender" value="male" id="g1"><label for="g1"> Male</label><br>
+    <input type="radio" name="gender" value="female" id="g2"><label for="g2"> Female</label>
+  </td></tr>
+  <tr><td>Marital status:</td><td>
+    <select name="marital">
+      <option value="single">single</option>
+      <option value="married">married</option>
+      <option value="other" selected>other</option>
+    </select>
+  </td></tr>
+  <tr><td>You know about my website from:</td><td>
+    <select name="source" multiple size="4">
+      <option value="internet">internet</option>
+      <option value="friend">friend</option>
+      <option value="search-engine">search engine</option>
+      <option value="other">other</option>
+    </select>
+    <br><small>(Hold Ctrl to select more than one)</small>
+  </td></tr>
+  <tr><td>Mail:</td><td><input type="text" name="mail"></td></tr>
+  <tr><td>Subject:</td><td><input type="text" name="subject"></td></tr>
+  <tr><td>Message:</td><td><textarea name="message" rows="5" cols="30"></textarea></td></tr>
+  <tr><td colspan="2" style="text-align:center"><input type="submit" value="Submit"> <input type="reset" value="Reset"></td></tr>
+</table>
+</form>
+<p class="center"><a href="Contact_NoTable.html">Version without table</a> | <a href="Home.html">Home</a></p>
+</div>
+</body>
+</html>

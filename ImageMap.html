@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Image map example">
+<title>Image map</title>
+<link rel="icon" href="resources/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="resources/css/style.css">
+</head>
+<body>
+<div class="wrap center">
+<h1>Image Map</h1>
+<p>Click a shape to navigate.</p>
+<img src="resources/images/imagemap.svg" width="600" height="300" alt="Clickable shapes" usemap="#nav">
+<map name="nav">
+  <area shape="rect" coords="30,60,180,240" href="Home.html" alt="Home">
+  <area shape="circle" coords="300,150,90" href="About.htm" alt="About">
+  <area shape="poly" coords="420,240,510,50,580,240" href="Contact.htm" alt="Contact">
+</map>
+</div>
+</body>
+</html>
